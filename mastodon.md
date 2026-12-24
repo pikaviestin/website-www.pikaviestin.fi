@@ -16,7 +16,7 @@ Pikaviestimen tarjoama Mastodon-instanssi on nimeltään sauna.social.
 
 ## Mastodonin käyttöönotto
 
-1. Luo pikaviestin-tunnus
+1. [Luo pikaviestin-tunnus](/luo-tunnus/)
 2. Avaa [sauna.social](https://sauna.social/)
 3. Valitse oikealta "Log In"
 4. Valitse "or log in with Pikaviestin.fi"
