@@ -7,6 +7,11 @@ exclude:
   - CNAME
   - Gemfile
   - Gemfile.lock
+  - devenv.nix
+  - devenv.yaml
+  - devenv.lock
+  - .devenv
+  - .direnv
   - alembic-jekyll-theme.gemspec
   - '.jekyll-cache'
 

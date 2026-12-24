@@ -11,3 +11,7 @@ Gemfile.lock
 tietosuojaseloste.pdf
 node_modules/
 chrome/
+.direnv/
+.devenv*
+devenv.local.nix
+devenv.local.yaml
