@@ -8,7 +8,7 @@ Olet onnistuneesti luonut pikaviestin.fi-tunnuksen. Pääset sillä kaikkiin pal
 
 *Kuten Discord, Slack tai WhatsApp.*
 
-* **Tietokoneella:** kirjaudu sisään Elementissä ([chat.pikaviestin.fi](https://chat.pikaviestin.fi)) tai Sablessa ([sable.pikaviestin.fi](https://sable.pikaviestin.fi)).
+* **Tietokoneella:** siirry [selain-Elementiin](https://chat.pikaviestin.fi/) tai [selain-Sableen](https://sable.pikaviestin.fi/) ja kirjaudu sisään.
 * **Puhelimella:** asenna [Element-sovellus](https://element.io/download). Kun sovellus kysyy kotipalvelinta (engl. homeserver), anna `pikaviestin.fi`.
 * Osoitteesi, josta sinut tavoittaa, on `@käyttäjätunnuksesi:pikaviestin.fi`.
 
