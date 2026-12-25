@@ -21,7 +21,7 @@ Sinun ei tarvitse antaa nimeäsi, puhelinnumeroasi tai muita yhteystietojasi kes
 ### Käyttöönotto
 
 1. [Luo tunnus pikaviestimeen](/luo-tunnus/)
-2. Tietokoneen selaimessa: siirry [selain-Elementiin](https://chat.pikaviestin.fi/) ja kirjaudu sisään
+2. Tietokoneen selaimessa: avaa [Element](https://chat.pikaviestin.fi/) tai [Sable](https://sable.pikaviestin.fi/) ja kirjaudu sisään
 3. Puhelimella: [Asenna](https://element.io/download) Element-appi puhelimeesi. Kirjautuessa kysyttävä kotipalvelimesi (_engl._ homeserver) on `pikaviestin.fi`.
 4. Aloita keskustelut Matrix-viestiverkossa. Käyttäjätunnuksesi eli osoitteesi josta sinut tavoittaa (vrt. sähköpostiosoite) on muotoa `@käyttäjätunnuksesi:pikaviestin.fi`.
 
@@ -31,7 +31,7 @@ Jos löysit tänne ystäväsi kutsusta, on hän antanut sinulle osoitteensa muod
 
 Matrix-viestiverkkoa voit käyttää [usealla eri asiakasohjelmalla](https://matrix.org/clients/) oman makusi mukaan. Tarjoamme selaimella käytettäväksi tällä hetkellä selainpohjaista [Element](https://chat.pikaviestin.fi) -ohjelmaa, joka on säädetty toimimaan pikaviestin.fi-palvelun kanssa suoraan parhaalla mahdollisella tavalla.
 
-Lisäksi on tarjolla selainpohjainen [Cinny](https://cinny.pikaviestin.fi).
+Lisäksi on tarjolla selainpohjainen [Sable](https://sable.pikaviestin.fi).
 
 ### Mobiilisovellukset
 
