@@ -20,7 +20,7 @@ Pikaviestimen tarjoama Mobilizon-instanssi on nimeltään Järkkää.fi
 
 ## Mobilizonin käyttöönotto
 
-1. Luo [pikaviestin-tunnus](https://www.pikaviestin.fi/)
+1. Luo [pikaviestin-tunnus](/luo-tunnus/)
 2. Avaa [järkkää.fi](https://järkkää.fi/)
 3. Valitse ylhäältä oikealta "Log In"
 4. Valitse "Sign in with Pikaviestin.fi-tunnus"

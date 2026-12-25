@@ -131,6 +131,9 @@ navigation_header:
   url: /blog/
 - title: Tietosuojaseloste
   url: /tietosuojaseloste.pdf
+- title: Luo tunnus
+  url: /luo-tunnus/
+  class: item--cta
 
 navigation_footer:
 - title: Kapsi Internet-käyttäjät ry
