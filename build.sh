@@ -1,4 +1,5 @@
 #!/bin/sh
+set -e
 printf "Ensuring dependencies are installed...\n"
 bundle install
 npm install -g corepack@0.31.0 # Related bug: https://github.com/nodejs/corepack/issues/612
