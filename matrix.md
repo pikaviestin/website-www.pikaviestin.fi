@@ -37,11 +37,15 @@ Lisäksi on tarjolla selainpohjainen [Sable](https://sable.pikaviestin.fi).
 
 [Element](https://element.io/): [Android](https://play.google.com/store/apps/details?id=im.vector.app) [iOS](https://apps.apple.com/app/element-messenger/id1083446067)
 
+[Sable](https://sable.moe/): [Android](https://play.google.com/store/apps/details?id=moe.sable.client) [iOS](https://apps.apple.com/app/sable-chat/id6820482696)
+
 [FluffyChat](https://fluffychat.im/): [Android](https://play.google.com/store/apps/details?id=chat.fluffy.fluffychat) [iOS](https://apps.apple.com/app/fluffychat/id1551469600)
 
 ### Työpöytäsovellukset
 
 [Element](https://element.io/): [Windows, Linux ja MacOS](https://element.io/get-started#download)
+
+[Sable](https://sable.moe/): [Windows, Linux ja MacOS](https://sable.moe/download/)
 
 ## Mihin muihin pikaviestipalveluihin pääsen
 
